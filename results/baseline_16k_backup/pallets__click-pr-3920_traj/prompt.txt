@@ -1,0 +1,11 @@
+Resolve the following software issue in the repository located at /workspace.
+1. Explore the codebase and locate the root cause.
+2. Reproduce the bug using terminal commands or a minimal reproduction script.
+3. Edit the source files to fix the bug and run existing tests to verify no regressions occur.
+
+Issue Description:
+Drop support for Python 3.10
+
+This drop Python 3.10 and raise the minimum Python to 3.11, as discussed in https://github.com/pallets/click/issues/3154#issuecomment-6656020009 , now that Python 3.10 is no longer maintained.
+
+This has the advantage of simplifying some typing imports.

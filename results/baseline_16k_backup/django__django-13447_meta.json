@@ -1,0 +1,9 @@
+{
+  "instance_id": "django__django-13447",
+  "track": "benchmark",
+  "llm_model": "openai/swe-agent-16k",
+  "llm_base_url": "http://host.docker.internal:11434/v1",
+  "wall_clock_sec": 11.82,
+  "agent_exit_code": 0,
+  "patch_bytes": 0
+}

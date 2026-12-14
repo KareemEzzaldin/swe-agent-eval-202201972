@@ -1,0 +1,30 @@
+EXIT_CODE: 0
+--- STDOUT ---
+
+--- STDERR ---
+[12/14/26 14:45:53] WARNING  No persistence_dir provided; falling   state.py:506
+                             back to InMemoryFileStore. EventLog                
+                             data will not persist across requests.             
+[12/14/26 14:45:53] INFO     Created new conversation               state.py:577
+                             44d26f97-1310-49c7-8fe8-7fdfbc0396a2               
+[12/14/26 14:45:53] INFO     TaskTrackerExecutor initialized   definition.py:161
+                             with save_dir: None                                
+[12/14/26 14:45:53] WARNING  tmux is not installed. Falling back  factory.py:181
+                             to subprocess-based terminal, which                
+                             may be less stable. For best agent                 
+                             performance, install tmux (e.g.                    
+                             `apt-get install tmux` or `brew                    
+                             install tmux`).                                    
+[12/14/26 14:45:53] INFO     FileEditor initialized with cwd:      editor.py:105
+                             /workspace                                         
+/app/.venv/lib/python3.13/site-packages/openhands/tools/terminal/impl.py:115: UserWarning: tmux is not installed. Falling back to subprocess-based terminal, which may be less stable. For best agent performance, install tmux (e.g. `apt-get install tmux` or `brew install tmux`).
+  self._session = create_terminal_session(
+[12/14/26 14:45:53] INFO     Using shell:             subprocess_terminal.py:142
+                             /usr/bin/bash                                      
+[12/14/26 14:45:54] INFO     TerminalExecutor initialized with       impl.py:124
+                             working_dir: /workspace, username:                 
+                             None, terminal_type: TerminalSession               
+[12/14/26 14:45:54] INFO     Loaded 3 tools from spec                base.py:540
+/app/.venv/lib/python3.13/site-packages/openhands/sdk/llm/utils/telemetry.py:285: UserWarning: Cost calculation failed: This model isn't mapped yet. model=swe-agent-16k, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+  warnings.warn(f"Cost calculation failed: {e}")
+

@@ -1,0 +1,9 @@
+{
+  "instance_id": "pallets__click-pr-3902",
+  "track": "real_world",
+  "llm_model": "openai/swe-agent-16k",
+  "llm_base_url": "http://host.docker.internal:11434/v1",
+  "wall_clock_sec": 14.84,
+  "agent_exit_code": 0,
+  "patch_bytes": 0
+}

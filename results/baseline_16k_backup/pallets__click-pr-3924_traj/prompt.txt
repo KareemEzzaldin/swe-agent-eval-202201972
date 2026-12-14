@@ -1,0 +1,19 @@
+Resolve the following software issue in the repository located at /workspace.
+1. Explore the codebase and locate the root cause.
+2. Reproduce the bug using terminal commands or a minimal reproduction script.
+3. Edit the source files to fix the bug and run existing tests to verify no regressions occur.
+
+Issue Description:
+Parser rewrite 2
+
+- Remove old parser that was private 
+- Replace with with a private function `Command._parse_args`
+- That function is factored into static methods for `_build_opt_tables`, `_scan_tokens`, and `_assign_args`. 
+- Remove protected args 
+- Increase end to end test coverage for all cases I could think of related to parser branches 
+- So far as I can tell no behavior changes for new parser except a bugfix. The parser now errors when a user invokes a normalized option that has collapsed to another option such that one is unreachable. It does not error when one of the names for an option collapses to another such as `-S` to `-s` for lowercase token normalization, when they are just other names for the same thing.
+- `split_arg_string` is now public. It was basically halfway public already where we import it in the docs but not from the top level to show how to make you own shell completion. Its very small. 
+
+ToDo: 
+
+- [x] Make fixes from reviews
