@@ -1,0 +1,12 @@
+datasets>=2.18.0
+huggingface-hub>=0.22.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+httpx>=0.27.0
+pydantic>=2.6.0
+pandas>=2.2.0
+numpy>=1.26.0
+json-repair>=0.25.0
+requests>=2.31.0
+tqdm>=4.66.0
+pyyaml>=6.0.1
