@@ -1,9 +1,9 @@
-# Empirical Evaluation & Architectural Extension of Local SWE Agents
+﻿# Empirical Evaluation & Architectural Extension of Local SWE Agents
 
 - **Student Name:** Kareem Ezzaldin
 - **University ID:** `202201972`
 - **GitHub Repository:** [KareemEzzaldin/swe-agent-eval-202201972](https://github.com/KareemEzzaldin/swe-agent-eval-202201972)
-- **Course:** SW403 — AI in Modern Software Engineering (Fall 2026)
+- **Course:** SW403 â€” AI in Modern Software Engineering (Fall 2026)
 
 ---
 
@@ -25,26 +25,26 @@ om Model SHA256 Digests:** `<Paste output of: ollama list>`
 
 ```text
 swe-agent-eval-202201972/
-├── README.md                       # Hardware specs, setup guide, CLI commands, model digests
-├── requirements.txt                # Python dependencies for harness, analysis, and proxy
-├── manifests/
-│   ├── sample_benchmark.py         # Deterministic ID-seeded sampling script (Part 1)
-│   ├── assigned_instances.json     # 4 sampled SWE-bench Lite instances (Part 1)
-│   └── live_repo_manifest.json     # Claimed repo URL, 4 PR links, base SHAs, issue prompts (Part 1)
-├── harness/
-│   ├── docker-compose.yml          # Containerized OpenHands + LiteLLM + Ollama setup (Part 1)
-│   ├── Modelfile                   # Exact Ollama model parameters (context length, temperature) (Part 1)
-│   └── run_eval.py                 # Automated patch application & test-suite runner (Part 1)
-├── analysis/
-│   ├── parse_trajectories.py       # Script computing Pass@1, steps, tokens, latency (Part 2)
-│   └── failure_taxonomy.csv        # Per-instance failure classification with evidence links (Part 2)
-├── intervention/
-│   └── proxy_server.py             # Track B: HTTP reliability proxy middleware (Part 3)
-├── results/
-│   ├── baseline/                   # Raw OpenHands JSON trajectories, .patch files, test logs
-│   └── intervention/               # Post-intervention trajectories, .patch files, test logs
-└── report/
-    └── report.pdf                  # Compiled 4-6 page IEEE/ACM-style technical report (Part 4)
+â”œâ”€â”€ README.md                       # Hardware specs, setup guide, CLI commands, model digests
+â”œâ”€â”€ requirements.txt                # Python dependencies for harness, analysis, and proxy
+â”œâ”€â”€ manifests/
+â”‚   â”œâ”€â”€ sample_benchmark.py         # Deterministic ID-seeded sampling script (Part 1)
+â”‚   â”œâ”€â”€ assigned_instances.json     # 4 sampled SWE-bench Lite instances (Part 1)
+â”‚   â””â”€â”€ live_repo_manifest.json     # Claimed repo URL, 4 PR links, base SHAs, issue prompts (Part 1)
+â”œâ”€â”€ harness/
+â”‚   â”œâ”€â”€ docker-compose.yml          # Containerized OpenHands + LiteLLM + Ollama setup (Part 1)
+â”‚   â”œâ”€â”€ Modelfile                   # Exact Ollama model parameters (context length, temperature) (Part 1)
+â”‚   â””â”€â”€ run_eval.py                 # Automated patch application & test-suite runner (Part 1)
+â”œâ”€â”€ analysis/
+â”‚   â”œâ”€â”€ parse_trajectories.py       # Script computing Pass@1, steps, tokens, latency (Part 2)
+â”‚   â””â”€â”€ failure_taxonomy.csv        # Per-instance failure classification with evidence links (Part 2)
+â”œâ”€â”€ intervention/
+â”‚   â””â”€â”€ proxy_server.py             # Track B: HTTP reliability proxy middleware (Part 3)
+â”œâ”€â”€ results/
+â”‚   â”œâ”€â”€ baseline/                   # Raw OpenHands JSON trajectories, .patch files, test logs
+â”‚   â””â”€â”€ intervention/               # Post-intervention trajectories, .patch files, test logs
+â””â”€â”€ report/
+    â””â”€â”€ report.pdf                  # Compiled 4-6 page IEEE/ACM-style technical report (Part 4)
 ```
 
 ---
