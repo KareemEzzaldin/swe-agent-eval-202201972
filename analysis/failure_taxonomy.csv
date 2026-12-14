@@ -1,0 +1,9 @@
+instance_id,track,status,failure_category,failure_subtype,evidence_step,root_cause_notes
+django__django-13033,benchmark,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak + Hallucinated Tool ('think'),step 1,Emitted {"name": "think"} in message.content with tool_calls=null; SDK terminated loop immediately
+django__django-13447,benchmark,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak (Valid Tool 'file_editor'),step 1,Emitted {"name": "file_editor"} in message.content with tool_calls=null and guessed path /workspace/app_list.py
+pallets__click-pr-3877,real_world,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak + Hallucinated Tool ('think'),step 1,Emitted {"name": "think"} in message.content with tool_calls=null; premature termination
+pallets__click-pr-3902,real_world,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak (Valid Tool 'file_editor'),step 1,Emitted {"name": "file_editor"} in message.content with tool_calls=null and guessed path /workspace/click/HelpFormatter.py
+pallets__click-pr-3920,real_world,FAIL,Protocol & Schema Failure,Plain-Text Tool Leak + Missing 'command' Arg,step 1,Emitted {"name": "file_editor", "arguments": {"path": "/workspace/setup.py"}} in content without required 'command' field
+pallets__click-pr-3924,real_world,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak + Hallucinated Tool ('think'),step 1,Emitted {"name": "think"} in message.content with tool_calls=null; premature termination
+scikit-learn__scikit-learn-10949,benchmark,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak + Hallucinated Tool ('think'),step 1,Emitted {"name": "think"} in message.content with tool_calls=null; premature termination
+scikit-learn__scikit-learn-25747,benchmark,FAIL,Protocol & Serialization Failure,Plain-Text Tool Leak + Hallucinated Tool ('think'),step 1,Emitted {"name": "think"} in message.content with tool_calls=null; premature termination

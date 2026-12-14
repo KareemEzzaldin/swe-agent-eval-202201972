@@ -1,0 +1,9 @@
+instance_id,track,mode,status,resolved,steps,prompt_tokens,completion_tokens,total_tokens,wall_clock_sec,auto_suggested_failure,evidence_steps
+django__django-13033,benchmark,baseline,FAIL,0,1,7865,63,7928,15.23,Empty Patch / No Edits,No git diff produced
+django__django-13447,benchmark,baseline,FAIL,0,1,6925,26,6951,12.03,Empty Patch / No Edits,No git diff produced
+pallets__click-pr-3877,real_world,baseline,FAIL,0,1,7320,76,7396,13.79,Empty Patch / No Edits,No git diff produced
+pallets__click-pr-3902,real_world,baseline,FAIL,0,1,7358,67,7425,13.9,Empty Patch / No Edits,No git diff produced
+pallets__click-pr-3920,real_world,baseline,FAIL,0,1,6923,19,6942,12.31,Empty Patch / No Edits,No git diff produced
+pallets__click-pr-3924,real_world,baseline,FAIL,0,1,7047,36,7083,12.77,Empty Patch / No Edits,No git diff produced
+scikit-learn__scikit-learn-10949,benchmark,baseline,FAIL,0,1,7324,52,7376,13.33,Empty Patch / No Edits,No git diff produced
+scikit-learn__scikit-learn-25747,benchmark,baseline,FAIL,0,1,8642,64,8706,25.86,Empty Patch / No Edits,No git diff produced
